@@ -20,7 +20,7 @@ source(here::here("scripts","01-setup.R"))
 This now reads the Lauwersmeer data file from great tits
 
 ```{r}
-gsheets_auth()  # you can put: email="c.both@rug.nl"
+gsheets_auth(email= e.j.c.m.van.hofwegen@student.rug.nl)  # you can put: email="c.both@rug.nl"
 
 
 data<-read_gsdb("https://docs.google.com/spreadsheets/d/10ftwcnis0hG8lLTPbWfEgOxTiErLVfSSDrt0hTB8ywE")
